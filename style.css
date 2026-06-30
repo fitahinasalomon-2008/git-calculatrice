@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    user-select: none;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background: #120f1f;
+    display: grid;
+    place-items: center;
+}
+
+#container {
+    width: 330px;
+    background: #120f1f;
+    border-radius: 10px;
+    padding: 40px 30px;
+    box-shadow: -3px -3px 7px #221d3b,
+        3px 3px 5px #00000070;
+}
+
+.resultat {
+    height: 60px;
+    width: 100%;
+    background: #120f1f;
+    box-shadow: inset -3px 7px #221d3b,
+        inset 3px 5px #00000070;
+
+    input {
+        height: 100%;
+        width: 100%;
+        text-align: right;
+        background: transparent;
+        border: none;
+        outline: none;
+        color: aliceblue;
+        padding: 1rem;
+        font-size: 20px;
+        font-weight: 500;
+
+    }
+}
+
+.btn_box {
+    padding: 30px 0 0 0;
+    text-align: center;
+}
+
+.touche,
+.suprr {
+    width: 56px;
+    height: 36px;
+    margin: 3px;
+    font-size: 23px;
+    background: #120f1f;
+    color: #f1f1f1f1;
+    border: solid 1px black;
+    cursor: pointer;
+    box-shadow: -3px -3px 7px #221d3b,
+        3px 3px 5px #00000070;
+    border-radius: 10px;
+
+    &:hover {
+        scale: 0.95;
+    }
+
+    &:active {
+        scale: 1;
+    }
+
+    transition: 0.05s;
+
+}
+.egal {
+        width: 56px;
+    height: 36px;
+    margin: 3px;
+    font-size: 23px;
+    background: #120f1f;
+    color: #f1f1f1f1;
+    border: solid 1px black;
+    cursor: pointer;
+    box-shadow: -3px -3px 7px #221d3b,
+        3px 3px 5px #00000070;
+    border-radius: 10px;
+
+    &:hover {
+        scale: 0.95;
+    }
+
+    &:active {
+        scale: 1;
+    }
+
+    transition: 0.05
+}
