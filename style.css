@@ -13,23 +13,26 @@ html {
 }
 
 body {
-    background: #fff;
+    background: #120f1f;
     display: grid;
     place-items: center;
 }
 
 #container {
     width: 330px;
-    background: #000000;
+    background: #120f1f;
     border-radius: 10px;
-    padding: 50px 30px;
+    padding: 70px 30px;
+    box-shadow: -3px -3px 7px #221d3b,
+        3px 3px 5px #00000070;
 }
 
 .resultat {
     height: 60px;
     width: 100%;
-    background: #757571;
-    box-shadow: inset 2px  3px 1px #fff;
+    background: #120f1f;
+    box-shadow: inset -3px 7px #221d3b,
+        inset 3px 5px #00000070;
 
     input {
         height: 100%;
@@ -38,7 +41,7 @@ body {
         background: transparent;
         border: none;
         outline: none;
-        color: #0f0f0f;
+        color: aliceblue;
         padding: 1rem;
         font-size: 20px;
         font-weight: 500;
@@ -58,9 +61,11 @@ body {
     margin: 3px;
     font-size: 23px;
     background: #120f1f;
-    color: #cabf1cf1;
+    color: #bcd103f1;
     border: solid 1px black;
     cursor: pointer;
+    box-shadow: -3px -3px 7px #221d3b,
+        3px 3px 5px #00000070;
     border-radius: 10px;
 
     &:hover {
@@ -75,21 +80,24 @@ body {
 
 }
 #operation {
-    color: #09cec4;
+    color: #07c5d3;
 }
 #effacer {
-    color: #ff0303;
+    color: #a10a05;
 }
 .egal {
-        width: 56px;
-    height: 36px;
+    width: 56px;
+    height: 46px;
     margin: 3px;
     font-size: 23px;
     background: #120f1f;
     color: #f1f1f1f1;
     border: solid 1px black;
     cursor: pointer;
+    box-shadow: -3px -3px 7px #221d3b,
+        3px 3px 5px #00000070;
     border-radius: 10px;
+    color: #bcd103f1;
 
     &:hover {
         scale: 0.95;
